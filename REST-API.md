@@ -15,4 +15,15 @@ URI | HTTP Method | Data | Operation | Description
 `/alerts/from/{useremail}` | GET | alert | retrieve | get all alerts sent from user {useremail}
 `/sensors/reading` | POST | sensor_reading | create | create a new  sensor reading
 
+----
+
+To pass objects to or retrieve objects from the server, the objects will be encoded as JSON objects.
+The advantage of JSON over XML is that it is slightly smaller and therefore the amount of data that needs to be distributed over the network is lessened.
+
+----
+
+Each object will have a [JSON Schema](http://tools.ietf.org/html/draft-zyp-json-schema-04) to define how it will be converted to/from JSON.
+
+----
+
 
