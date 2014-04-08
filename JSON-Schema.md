@@ -1,5 +1,5 @@
 ## User
-{
+	{
 	"type":"object",
 	"title": "user",
 	"properties":{
@@ -21,5 +21,5 @@
 			}
 		}
 	}
-}
+	}
 
