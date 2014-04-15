@@ -14,6 +14,7 @@ URI | HTTP Method | Data | Operation | Description
 `/alerts/to/{useremail}` | GET | alert | retrieve | get all alerts sent to user {useremail}
 `/alerts/from/{useremail}` | GET | alert | retrieve | get all alerts sent from user {useremail}
 `/sensors/reading` | POST | sensor_reading | create | create a new  sensor reading
+`/sensors/reading/{useremail}` | GET | sensor_reading | retrieve | gets the sensor readings for user {useremail}
 
 ----
 
