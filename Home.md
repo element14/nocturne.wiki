@@ -21,3 +21,9 @@ These JSON schema describe the objects that will be passed over the API:
  * https://github.com/element14/nocturne/blob/master/Android/Screenshots/ss_activity_connection_request.png
 
 
+## Screenshots - iPhone:
+
+
+## Screenshots - Server:
+
+
