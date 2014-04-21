@@ -2,7 +2,10 @@
 
 You can find design elements here.
 
-## First up is the REST API:
+## Data Model:
+ * ![Data Model](https://raw.githubusercontent.com/element14/nocturne/master/Design/data_model.png)
+
+## REST API:
  * [REST API](https://github.com/element14/nocturne/wiki/REST-API)
 
 ## JSON schema:
