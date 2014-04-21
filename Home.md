@@ -3,7 +3,7 @@
 You can find design elements here.
 
 ## Data Model:
- * ![Data Model](https://raw.githubusercontent.com/element14/nocturne/master/Design/data_model.png)
+ ![Data Model](https://raw.githubusercontent.com/element14/nocturne/master/Design/data_model.png)
 
 ## REST API:
  * [REST API](https://github.com/element14/nocturne/wiki/REST-API)
