@@ -17,3 +17,6 @@ You can find design elements here.
  * https://github.com/element14/nocturne/blob/master/Android/Screenshots/ss_activity_alert_detected.png
  * https://github.com/element14/nocturne/blob/master/Android/Screenshots/ss_activity_alert_carer.png
  * https://github.com/element14/nocturne/blob/master/Android/Screenshots/ss_activity_connect.png
+ * https://github.com/element14/nocturne/blob/master/Android/Screenshots/ss_activity_connection_request.png
+
+
