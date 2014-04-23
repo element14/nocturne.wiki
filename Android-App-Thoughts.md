@@ -2,11 +2,15 @@
 
 ## User registration
  * User enters their details
- * App sends details to server
+ * User details saved to local database
+ * User details save to local database fails
+ * User details sent details to server
  * Server responds with "success - user registered"
  * Server responds with "failed - user already registered"
  * Server responds with "failed - error"
  * registration fails "no server connection"
+   * do we retry??
+   * if so: how many times??
  * registration fails "invalid server response"
 
 ## SensorTag Polling
