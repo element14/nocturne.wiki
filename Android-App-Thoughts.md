@@ -1,4 +1,6 @@
-Scenarios:
+# Scenarios:
+
+## User registration
  * User enters their details
  * App sends details to server
  * Server responds with "success - user registered"
@@ -6,3 +8,17 @@ Scenarios:
  * Server responds with "failed - error"
  * registration fails "no server connection"
  * registration fails "invalid server response"
+
+## SensorTag Polling
+ * SensorTag found
+ * SensorTag not found
+ * SensorTag reading retrieved
+ * SensorTag reading retrieval failed
+ * SensorTag reading written to local database
+ * SensorTag reading sent to server
+ * SensorTag reading failed to write to local database
+ * SensorTag reading send to server failed
+
+
+
+
