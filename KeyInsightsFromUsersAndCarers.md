@@ -2,6 +2,7 @@
 * **Edith** – Highlights the problem of living on your own with having no one to check she is ok.
 * **Elaine** – sees her father most days. Does not feel she can leave him for more than a day.  He has a pendent alarm, often leaves it places.  Not sure he would be able to activate it. Her father worries about falls.
 * **Brian** – likes regular contact with his daughter when she rings to see how he is. He would not like an automatic system if it ment she would call less often.
+
 # Carers
 * **Karen** (AHH) – story about a client forgetting to wear their pendent.
 * **Karen** (Age UK) - Out of bed sensors can give false alarms if the person gets out of the bed to go to the toilet.  Technology that can help people stay in their own home is a good thing.  People deny they need some assistive technology until a crisis occurs.  The technology should not be seen as being something for someone with a disability. People will use their mobile phones instead of assistive technology.  We should aim for a target price of £30 to £50.
