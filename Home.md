@@ -2,7 +2,6 @@
 
 You can find design elements here.
 
-Requirements
  * [Requirements](https://github.com/element14/nocturne/wiki/Requirements)
 
 ## Data Model:
@@ -15,6 +14,8 @@ Requirements
 These JSON schema describe the objects that will be passed over the API:
  * [REST Response Message](https://github.com/element14/nocturne/wiki/JSON-Schema---REST-Response)
  * [User Object](https://github.com/element14/nocturne/wiki/JSON-Schema---User)
+ * [Alert Object](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert)
+ * [Sensor Reading](https://github.com/element14/nocturne/wiki/JSON-Schema---SensorReading)
 
 
 ## Screenshots - Android:
