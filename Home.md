@@ -2,6 +2,9 @@
 
 You can find design elements here.
 
+Requirements
+ * [Requirements](https://github.com/element14/nocturne/wiki/Requirements)
+
 ## Data Model:
  ![Data Model](https://raw.githubusercontent.com/element14/nocturne/master/Design/data_model.png)
 
