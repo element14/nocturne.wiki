@@ -3,6 +3,7 @@
 You can find design elements here.
 
  * [Requirements](https://github.com/element14/nocturne/wiki/Requirements)
+ * [Key insights from users and carers](https://github.com/element14/nocturne/wiki/KeyInsightsFromUsersAndCarers)
 
 ## Data Model:
  ![Data Model](https://raw.githubusercontent.com/element14/nocturne/master/Design/data_model.png)
