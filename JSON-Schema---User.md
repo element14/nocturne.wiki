@@ -17,7 +17,7 @@
 				"addr_line3": {"type":"string", "required":true, "maxLength": 255},
 				"postcode": {"type":"string", "required":true, "maxLength": 255},
 				"phone_home": {"type":"string", "required":true, "maxLength": 255},
-				"phone_mbl": {"type":"string", "required":true, "maxLength": 255},
+				"phone_mbl": {"type":"string", "required":true, "maxLength": 255}
 			}
 		}
 	}
