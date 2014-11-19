@@ -8,7 +8,7 @@ URI | HTTP Method | Data | Operation | Description
 `/users` | GET | user | retrieve | Get all users
 `/users/{useremail}` | GET | user | retrieve | Get information about user {useremail}
 `/users` | POST | user | update | Update a users details
-`/users/connect/{useremail1}/with/{useremail2}` | POST | user | create | Connect {useremail1} with {useremail2}
+`/users/connect/` | POST | user_connect | create | Connect two users via their email addresses
 `/alerts/send` | POST | alert | create | Send an alert
 `/alerts/respond` | POST |       | create | Send a response to an alert
 `/alerts/to/{useremail}` | GET | alert | retrieve | get all alerts sent to user {useremail}
