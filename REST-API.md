@@ -9,6 +9,7 @@ URI | HTTP Method | Data | Operation | Description
 `/users/{useremail}` | GET | user | retrieve | Get information about user {useremail}
 `/users` | POST | user | update | Update a users details
 `/users/connect/` | POST | user_connect | create | Connect two users via their email addresses
+`/users/connect/status` | GET | user_connect | retrieve | Get the status of a connection request
 `/alerts/send` | POST | alert | create | Send an alert
 `/alerts/respond` | POST |       | create | Send a response to an alert
 `/alerts/to/{useremail}` | GET | alert | retrieve | get all alerts sent to user {useremail}
