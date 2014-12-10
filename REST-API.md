@@ -5,7 +5,7 @@ The following REST APIs will be available on the server:
 URI | HTTP Method | Data | Operation | Description
 :-- | :--: | :--: | :--: | :--:
 `/users/register` | POST | user | create | Create a new user
-`/users` | GET | user | retrieve | Get all users
+`/users` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get all users
 `/users/{useremail}` | GET | user | retrieve | Get information about user {useremail}
 `/users` | POST | user | update | Update a users details
 `/users/connect/` | POST | user_connect | create | Connect two users via their email addresses
