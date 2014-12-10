@@ -4,16 +4,16 @@ The following REST APIs will be available on the server:
 
 URI | HTTP Method | Data | Operation | Description
 :-- | :--: | :--: | :--: | :--:
-`/users/register` | POST | user | create | Create a new user
+`/users/register` | POST | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | create | Create a new user
 `/users` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get all users
-`/users/{useremail}` | GET | user | retrieve | Get information about user {useremail}
-`/users` | POST | user | update | Update a users details
-`/users/connect/` | POST | user_connect | create | Connect two users via their email addresses
-`/users/connect/status` | GET | user_connect | retrieve | Get the status of a connection request
-`/alerts/send` | POST | alert | create | Send an alert
+`/users/{useremail}` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get information about user {useremail}
+`/users` | POST | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | update | Update a users details
+`/users/connect/` | POST | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---UserConnect) | create | Connect two users via their email addresses
+`/users/connect/status` | GET | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---UserConnect) | retrieve | Get the status of a connection request
+`/alerts/send` | POST | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | create | Send an alert
 `/alerts/respond` | POST |       | create | Send a response to an alert
-`/alerts/to/{useremail}` | GET | alert | retrieve | get all alerts sent to user {useremail}
-`/alerts/from/{useremail}` | GET | alert | retrieve | get all alerts sent from user {useremail}
+`/alerts/to/{useremail}` | GET | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | retrieve | get all alerts sent to user {useremail}
+`/alerts/from/{useremail}` | GET | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | retrieve | get all alerts sent from user {useremail}
 `/sensors/reading` | POST | sensor_reading | create | create a new  sensor reading
 `/sensors/reading/{useremail}` | GET | sensor_reading | retrieve | gets the sensor readings for user {useremail}
 
