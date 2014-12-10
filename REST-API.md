@@ -14,8 +14,8 @@ URI | HTTP Method | Data | Operation | Description
 `/alerts/respond` | POST |       | create | Send a response to an alert
 `/alerts/to/{useremail}` | GET | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | retrieve | get all alerts sent to user {useremail}
 `/alerts/from/{useremail}` | GET | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | retrieve | get all alerts sent from user {useremail}
-`/sensors/reading` | POST | sensor_reading | create | create a new  sensor reading
-`/sensors/reading/{useremail}` | GET | sensor_reading | retrieve | gets the sensor readings for user {useremail}
+`/sensors/reading` | POST | [Sensor Reading](https://github.com/element14/nocturne/wiki/JSON-Schema---SensorReading) | create | create a new  sensor reading
+`/sensors/reading/{useremail}` | GET | [Sensor Reading](https://github.com/element14/nocturne/wiki/JSON-Schema---SensorReading) | retrieve | gets the sensor readings for user {useremail}
 
 ----
 
