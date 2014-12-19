@@ -9,6 +9,7 @@ URI | HTTP Method | Data | Operation | Description
 `/users/{useremail}` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get information about user {useremail}
 `/users` | POST | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | update | Update a users details
 `/users/connect/` | POST | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---UserConnect) | create | Connect two users via their email addresses
+`/users/connect/` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get a list of the users connected to the supplied user
 `/users/connect/status` | GET | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---UserConnect) | retrieve | Get the status of a connection request
 `/alerts/send` | POST | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | create | Send an alert
 `/alerts/respond` | POST |       | create | Send a response to an alert
