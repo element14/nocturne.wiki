@@ -9,8 +9,7 @@ URI | HTTP Method | Data | Operation | Description
 `/users/user_email={useremail}` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get information about user {useremail}
 `/users` | POST | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | update | Update a users details
 `/users/connect/` | POST | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---UserConnect) | create | Connect two users via their email addresses
-`/users/connect/user_email={useremail}` | GET | [User](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get a list of the users connected to the user {useremail}
-`/users/connect/status` | GET | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---UserConnect) | retrieve | Get the status of a connection request
+`/users/connect/user_email={useremail}` | GET | [User Connect](https://github.com/element14/nocturne/wiki/JSON-Schema---User) | retrieve | Get a list of the users connected to the user {useremail}
 `/alerts/send` | POST | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | create | Send an alert
 `/alerts/respond` | POST |       | create | Send a response to an alert
 `/alerts/to/user_email={useremail}` | GET | [Alert](https://github.com/element14/nocturne/wiki/JSON-Schema---Alert) | retrieve | get all alerts sent to user {useremail}
