@@ -3,12 +3,8 @@
 	"type":"object",
 	"title": "response",
 	"properties":{
-		"response": {
-			"status":"string",
-			"required":true,
-			"properties":{
-				"message": {"type":"string", "required":true, "maxLength": 1024},
-			}
+		"request": {"type":"string", "required":true, "maxLength": 1024},
+		"status": {"type":"string", "required":true, "maxLength": 1024},
+		"message": {"type":"string", "required":true, "maxLength": 1024},
 		}
-	}
 	}
